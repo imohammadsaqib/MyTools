@@ -19,3 +19,6 @@ A multi-screen native Android utility application built with Core Java, XML, and
 1. Clone the repository:
    ```bash
    git clone [https://github.com/imohammadsaqib/My-Tools.git](https://github.com/imohammadsaqib/My-Tools.git)
+
+## Download
+Download the latest Android APK directly from the [Releases](https://github.com/imohammadsaqib/MyTools/releases) section.
