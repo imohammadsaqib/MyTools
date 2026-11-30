@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="36dp"
+    android:paddingBottom="24dp">
+
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_rounded_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:contentDescription="Logo"
+            android:src="@drawable/sd"
+            app:tint="#FFFFFF" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvOverline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:letterSpacing="0.08"
+        android:text="DEVICE TOOLS"
+        android:textColor="#64748B"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iconContainer" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Calculator"
+        android:textColor="#0F172A"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvOverline" />
+
+    <LinearLayout
+        android:id="@+id/cardDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:layout_marginTop="64dp"
+        android:background="@drawable/bg_tool_button"
+        android:gravity="bottom|end"
+        android:orientation="vertical"
+        android:padding="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <TextView
+            android:id="@+id/tvExpression"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#64748B"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="start"
+            android:singleLine="true"
+            android:text="0"
+            android:textColor="#0F172A"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TableLayout
+        android:id="@+id/tableKeypad"
+        android:layout_width="354dp"
+        android:layout_height="436dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:stretchColumns="*"
+        app:layout_constraintBottom_toTopOf="@id/btnBack"
+        app:layout_constraintTop_toBottomOf="@id/cardDisplay"
+        app:layout_constraintVertical_bias="0.52"
+        tools:layout_editor_absoluteX="5dp">
+
+        <TableRow android:layout_marginVertical="3dp">
+
+            <Button
+                android:id="@+id/btnClear"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="C"
+                android:textColor="#EF4444"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnBackspace"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="⌫"
+                android:textColor="#64748B"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnPercent"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="%"
+                android:textColor="#2563EB"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnDivide"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="÷"
+                android:textColor="#2563EB"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow android:layout_marginVertical="3dp">
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="7"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="8"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="9"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnMultiply"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="×"
+                android:textColor="#2563EB"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow android:layout_marginVertical="3dp">
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="4"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="5"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="6"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="−"
+                android:textColor="#2563EB"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow android:layout_marginVertical="3dp">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="1"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="2"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="3"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="+"
+                android:textColor="#2563EB"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow android:layout_marginVertical="3dp">
+
+            <Button
+                android:id="@+id/btn00"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="00"
+                android:textColor="#0F172A"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="0"
+                android:textColor="#0F172A"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/btnDot"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:text="."
+                android:textColor="#0F172A"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btnEquals"
+                style="@style/Widget.AppCompat.Button.Borderless"
+                android:background="@drawable/bg_primary_button"
+                android:text="="
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </TableRow>
+    </TableLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_primary_button"
+        android:text="Back to Tools"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

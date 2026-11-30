@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="48dp"
+    android:paddingBottom="24dp">
+
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_rounded_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:contentDescription="Logo"
+            android:src="@drawable/sd"
+            app:tint="#FFFFFF" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvSignOut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"
+        android:text="Sign Out"
+        android:textColor="#EF4444"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/iconContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iconContainer" />
+
+    <TextView
+        android:id="@+id/tvOverline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:letterSpacing="0.08"
+        android:text="EXPLORE UTILITIES"
+        android:textColor="#64748B"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iconContainer" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Use Tools"
+        android:textColor="#0F172A"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvOverline" />
+
+    <ScrollView
+        android:id="@+id/scrollViewTools"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@id/btnNextQuiz"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnWifi"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@drawable/baseline_wifi_24"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Wi-Fi Utility"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBluetooth"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/stat_sys_data_bluetooth"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Bluetooth Utility"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnTorch"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/btn_star_big_on"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Torch / Flashlight"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCalculator"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:backgroundTint="#FDFDFD"
+                android:drawableStart="@android:drawable/ic_menu_agenda"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2561E7"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Calculator"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBrowser"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="In-App Browser"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnImageCapture"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/ic_menu_camera"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Image Capture"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnVideoCapture"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/presence_video_online"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Video Capture"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMediaPlayer"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/bg_tool_button"
+                android:drawableStart="@android:drawable/ic_media_play"
+                android:drawablePadding="14dp"
+                android:drawableTint="#2562E9"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="16dp"
+                android:text="Media Player"
+                android:textAllCaps="false"
+                android:textColor="#1E293B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnNextQuiz"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_primary_button"
+        android:text="Take Quiz  \u2192"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
